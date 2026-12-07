@@ -1,70 +1,41 @@
-# Getting Started with Create React App
+# Multi-step Registration Form in React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+[English](#english) | [Italiano](#italiano)
 
-## Available Scripts
+## English
 
-In the project directory, you can run:
+A React prototype exploring a multi-step registration form, shared state and client-side validation feedback. The interface uses the AluraFood name and presents account, personal and delivery information in separate steps.
 
-### `yarn start`
+### Features in the prototype
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Step indicator and a completion screen.
+- Controlled inputs and validation messages for fields such as email, password, name, telephone and address.
+- Shared counter state using React Context, plus an example authentication hook.
+- Interface components from Material UI and styled-components.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### Limitations
 
-### `yarn test`
+This is a frontend demonstration. It does not create accounts or send the form to a backend. The current submit handler advances even if fields are invalid, and logs submitted form data, including passwords, to the browser console. The authentication hook is illustrative, not real authentication. Use only dummy information when trying it.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Run locally
 
-### `yarn build`
+Install dependencies with `npm install`, then run `npm start` and open [http://localhost:3005](http://localhost:3005). Use `npm run build` to build and `npm test` to launch the test runner. The project uses React 17 and Create React App 4; modern Node.js versions may require compatibility adjustments. These commands have not been verified as part of this documentation update.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Italiano
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Un prototipo React dedicato a un modulo di registrazione a più passaggi, allo stato condiviso e ai messaggi di validazione lato client. L'interfaccia utilizza il nome AluraFood e presenta dati dell'account, personali e di consegna in passaggi separati.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Funzionalità del prototipo
 
-### `yarn eject`
+- Indicatore dei passaggi e schermata di completamento.
+- Campi controllati e messaggi di validazione per email, password, nome, telefono e indirizzo.
+- Contatore condiviso con React Context e un esempio di hook di autenticazione.
+- Componenti di interfaccia di Material UI e styled-components.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### Limitazioni
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Si tratta di una dimostrazione frontend. Non crea account né invia il modulo a un backend. Il gestore attuale passa allo step successivo anche se i campi non sono validi e scrive i dati inviati, comprese le password, nella console del browser. L'hook di autenticazione è illustrativo e non autentica realmente gli utenti. Per le prove, utilizzare solo dati fittizi.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Avvio locale
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `yarn build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Installa le dipendenze con `npm install`, poi esegui `npm start` e apri [http://localhost:3005](http://localhost:3005). Usa `npm run build` per creare la build e `npm test` per avviare i test. Il progetto usa React 17 e Create React App 4; le versioni recenti di Node.js potrebbero richiedere modifiche di compatibilità. Questi comandi non sono stati verificati durante l'aggiornamento della documentazione.
